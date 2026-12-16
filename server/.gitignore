@@ -1,0 +1,12 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+# Generated Prisma client (rebuilt by `npx prisma generate`)
+/src/generated/prisma
+
+# AI agent skill files added by `prisma init`
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
